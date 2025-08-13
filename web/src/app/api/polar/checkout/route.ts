@@ -48,7 +48,7 @@ export async function POST(request: Request) {
 
     // Create Polar checkout session for Solo lifetime pre-order
     // Create metadata object with only non-empty values
-    const metadata: Record<string, any> = {
+    const metadata: Record<string, string> = {
       plan: "solo_lifetime",
       locale: locale || "en",
     };

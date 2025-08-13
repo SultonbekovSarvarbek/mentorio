@@ -107,13 +107,13 @@ export default function Home() {
           setStartup("");
         }, 2000);
       } else {
-        const data = await response.json();
+        await response.json();
           
         alert(lang === 'ru' 
           ? 'Произошла ошибка при отправке. Пожалуйста, попробуйте еще раз.' 
           : 'An error occurred while submitting. Please try again.');
       }
-    } catch (error) {
+    } catch {
       
       alert(lang === 'ru' 
         ? 'Произошла ошибка при отправке. Пожалуйста, попробуйте еще раз.' 
@@ -129,7 +129,7 @@ export default function Home() {
       // Call our NestJS backend for Polar checkout
       const { apiRequest, apiConfig } = await import('@/lib/api');
       
-      const data = await apiRequest<{ url: string }>(apiConfig.endpoints.checkoutPolar, {
+      const response = await apiRequest<{ url: string }>(apiConfig.endpoints.checkoutPolar, {
         method: 'POST',
         body: JSON.stringify({ 
           email, 
@@ -142,9 +142,9 @@ export default function Home() {
         }),
       });
       
-      if (data?.url) {
+      if (response?.url) {
         // Remove embed parameter for new tab opening
-        const checkoutUrl = data.url.replace('?embed=true', '').replace('&embed=true', '');
+        const checkoutUrl = response.url.replace('?embed=true', '').replace('&embed=true', '');
         
         // Open checkout in new tab
         window.open(checkoutUrl, '_blank', 'noopener,noreferrer');
@@ -160,7 +160,7 @@ export default function Home() {
         
         alert(lang === 'ru' ? 'Ошибка при предзаказе' : 'Error during pre-order');
       }
-    } catch (error) {
+    } catch {
       
       alert(lang === 'ru' ? 'Ошибка при предзаказе' : 'Error during pre-order');
     } finally {

@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Send, Bot, User, AlertCircle, Lightbulb } from "lucide-react";
+import { Send, Bot, User, AlertCircle } from "lucide-react";
 import { type Language, translations } from "@/lib/i18n";
 
 interface Message {
@@ -106,17 +106,17 @@ export function AIChat({ lang }: AIChatProps) {
 
       setMessages(prev => [...prev, assistantMessage]);
 
-    } catch (err: any) {
+    } catch (err: unknown) {
       console.error('Chat error:', err);
       
       // Handle rate limit error specifically
-      if (err.message && (
+      if (err && typeof err === 'object' && 'message' in err && typeof err.message === 'string' && (
         err.message.includes('Rate limit exceeded') || 
         err.message.includes('Free limit reached') ||
         err.message.includes('У вас 5 бесплатных сообщений')
       )) {
         // Use the detailed error message from backend (includes Russian translation)
-        setError(err.message);
+        setError(err.message as string);
         setRemainingRequests(0);
         setIsRateLimited(true);
       } else {
@@ -151,9 +151,7 @@ export function AIChat({ lang }: AIChatProps) {
     autoResize();
   };
 
-  const handleExampleClick = (example: string) => {
-    sendMessage(example);
-  };
+
 
   return (
     <Card className="w-full max-w-4xl mx-auto h-[600px] flex flex-col">

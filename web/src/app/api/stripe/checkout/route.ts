@@ -58,7 +58,7 @@ export async function POST(request: Request) {
     });
 
     return NextResponse.json({ sessionId: session.id, url: session.url });
-  } catch (error) {
+  } catch {
     
     return NextResponse.json(
       { error: 'Failed to create checkout session' },

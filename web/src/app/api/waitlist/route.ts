@@ -3,7 +3,7 @@ import { NextResponse } from 'next/server';
 export async function POST(request: Request) {
   try {
     const body = await request.json();
-    const { email, name, startup } = body;
+    const { email } = body;
 
     // Validate email
     if (!email || !email.includes('@')) {
@@ -26,7 +26,7 @@ export async function POST(request: Request) {
       { message: 'Successfully added to waitlist!' },
       { status: 200 }
     );
-  } catch (error) {
+  } catch {
     
     return NextResponse.json(
       { error: 'Something went wrong' },
