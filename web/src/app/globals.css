@@ -57,3 +57,55 @@
     @apply bg-background text-foreground;
   }
 }
+
+@layer utilities {
+  /* Premium animations */
+  @keyframes gradient {
+    0%, 100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+  
+  .animate-gradient {
+    animation: gradient 8s ease infinite;
+  }
+  
+  .bg-300 {
+    background-size: 300% 300%;
+  }
+  
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+  
+  /* Premium glassmorphism effects */
+  .glass {
+    @apply backdrop-blur-md bg-white/10 dark:bg-gray-900/10 border border-white/20 dark:border-gray-800/20;
+  }
+  
+  .glass-card {
+    @apply backdrop-blur-xl bg-white/70 dark:bg-gray-900/70 border border-white/50 dark:border-gray-800/50;
+  }
+  
+  /* Premium shadows */
+  .shadow-premium {
+    @apply shadow-[0_20px_50px_rgba(8,_112,_184,_0.1)];
+  }
+  
+  .shadow-premium-lg {
+    @apply shadow-[0_35px_60px_-15px_rgba(8,_112,_184,_0.2)];
+  }
+  
+  /* Premium hover effects */
+  .hover-lift {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-premium-lg;
+  }
+  
+  /* Smooth scroll */
+  html {
+    scroll-behavior: smooth;
+  }
+}

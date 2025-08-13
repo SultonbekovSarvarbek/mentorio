@@ -201,6 +201,234 @@ export const translations = {
       privacy: "Политика конфиденциальности",
       rights: "© 2024 Mentorio. Все права защищены.",
       email: "Связаться: sarvarbeksultonbekov@gmail.com"
+    },
+    modal: {
+      waitlistSuccess: "Спасибо! Мы свяжемся с вами!",
+      demoTitle: "Демо Mentorio",
+      demoDescription: "Посмотрите, как работает AI-ментор для стартапов",
+      exampleDialogue: "Пример диалога:",
+      userMessage: "Как проверить идею стартапа?",
+      aiResponse: "Начни с Customer Development: проведи 20-30 интервью с потенциальными клиентами...",
+      metricsAnalysis: "Анализ метрик",
+      generation: "Генерация",
+      pitchDeck: "Pitch deck, BMC",
+      preorderTitle: "Mentorio Solo Pre-order"
+    },
+    preorder: {
+      title: "Предзаказ Mentorio Solo",
+      subtitle: "Заполните форму для оформления предзаказа",
+      email: "Email",
+      emailPlaceholder: "your@email.com",
+      name: "Имя и фамилия",
+      namePlaceholder: "Ваше имя",
+      startup: "Название стартапа",
+      startupPlaceholder: "Название вашего стартапа",
+      phone: "Номер телефона",
+      phonePlaceholder: "+998 90 123 45 67",
+      telegram: "Telegram",
+      telegramPlaceholder: "@username",
+      whatsapp: "WhatsApp",
+      whatsappPlaceholder: "+998 90 123 45 67",
+      termsAccept: "Я принимаю",
+      termsText: "условия предзаказа",
+      and: "и",
+      privacyText: "политику конфиденциальности",
+      continuePayment: "Продолжить к оплате",
+      processing: "Обработка...",
+      required: "Обязательное поле",
+      invalidEmail: "Неверный формат email"
+    },
+    success: {
+      title: "Спасибо за предзаказ!",
+      subtitle: "Ваша подписка успешно оформлена",
+      whatsNext: "Что дальше?",
+      steps: [
+        "Мы отправили подтверждение на вашу почту",
+        "Вы получите доступ к Mentorio в течение 24 часов",
+        "Наша команда свяжется с вами для онбординга"
+      ],
+      orderNumber: "Номер заказа:",
+      backToHome: "Вернуться на главную",
+      questions: "Есть вопросы? Напишите нам:",
+      loading: "Загрузка..."
+    },
+    chat: {
+      title: "AI Ментор",
+      subtitle: "Получите персональные советы для вашего стартапа",
+      placeholder: "Опишите вашу ситуацию или задайте вопрос... (Shift+Enter для новой строки)",
+      send: "Отправить",
+      sending: "Отправляется...",
+
+      limitWarning: "Ограниченная версия",
+      rateLimitError: "Превышен лимит запросов. Попробуйте через час.",
+      rateLimitReached: "У вас 5 бесплатных сообщений в день. Лимит исчерпан — зарегистрируйтесь, чтобы продолжить.",
+      errorGeneral: "Произошла ошибка. Попробуйте еще раз.",
+      // exampleQuestions: [
+      //   "Как составить эффективное резюме?",
+      //   "Какие навыки развивать для карьерного роста?",
+      //   "Как подготовиться к собеседованию?"
+      // ]
+    },
+    privacy: {
+      title: "Политика конфиденциальности",
+      lastUpdated: "Последнее обновление: 10 декабря 2024 г.",
+      footerQuestion: "Есть вопросы по обработке данных?",
+      footerContact: "Свяжитесь с нами:",
+      legalDocument: "Юридический документ",
+      sections: {
+        general: {
+          title: "1. Общие положения",
+          content: "ООО «YODDA» (далее - «Компания», «мы») обязуется защищать конфиденциальность персональных данных пользователей сервиса Mentorio (далее - «Сервис»). Настоящая Политика конфиденциальности описывает, как мы собираем, используем и защищаем вашу личную информацию."
+        },
+        company: {
+          title: "2. Информация о компании",
+          dataController: "Оператор персональных данных",
+          dataControllerValue: "ООО «YODDA»",
+          dpo: "Ответственный за обработку данных",
+          dpoValue: "SULTONBEKOV SARVARBEK ALIJON O'G'LI",
+          phone: "Телефон",
+          phoneValue: "+998 94 044 45 81",
+          email: "E-mail",
+          emailValue: "sarvarsarvar944@gmail.com", 
+          address: "Адрес",
+          addressValue: "Республика Узбекистан, г. Ташкент, Шайхантахурский район"
+        },
+        dataCollection: {
+          title: "3. Какую информацию мы собираем",
+          userProvided: {
+            title: "3.1 Информация, которую вы предоставляете:",
+            items: [
+              "Имя и фамилия",
+              "Адрес электронной почты", 
+              "Информация о стартапе или компании",
+              "Языковые предпочтения"
+            ]
+          },
+          autoCollected: {
+            title: "3.2 Информация, собираемая автоматически:",
+            items: [
+              "IP-адрес",
+              "Тип устройства и браузера",
+              "Время посещения и продолжительность сессии",
+              "Страницы, которые вы посещаете",
+              "Файлы cookie и аналогичные технологии"
+            ]
+          }
+        },
+        dataUsage: {
+          title: "4. Как мы используем вашу информацию",
+          items: [
+            "Обработка предзаказов и платежей",
+            "Предоставление доступа к сервису Mentorio",
+            "Отправка уведомлений о статусе заказа",
+            "Техническая поддержка пользователей",
+            "Улучшение качества сервиса",
+            "Соблюдение правовых требований"
+          ]
+        },
+        dataSharing: {
+          title: "5. Передача данных третьим лицам",
+          content: "Мы не продаём и не передаём ваши персональные данные третьим лицам, за исключением случаев, необходимых для:",
+          items: [
+            "Обработки платежей (через Polar и Stripe)",
+            "Соблюдения правовых требований",
+            "Защиты наших прав и безопасности"
+          ]
+        },
+        dataSecurity: {
+          title: "6. Безопасность данных",
+          items: [
+            "Шифрование данных при передаче и хранении",
+            "Ограниченный доступ к персональным данным",
+            "Регулярное обновление систем безопасности",
+            "Мониторинг несанкционированного доступа"
+          ]
+        },
+        dataRetention: {
+          title: "7. Сроки хранения данных",
+          content: "Мы храним ваши персональные данные только в течение времени, необходимого для достижения целей обработки или согласно требованиям законодательства."
+        },
+        userRights: {
+          title: "8. Ваши права",
+          items: [
+            "Доступ к вашим персональным данным",
+            "Исправление неточных данных",
+            "Удаление данных",
+            "Ограничение обработки",
+            "Переносимость данных",
+            "Возражение против обработки"
+          ]
+        },
+        cookies: {
+          title: "9. Использование файлов cookie",
+          content: "Мы используем файлы cookie для улучшения работы сайта и анализа использования. Вы можете управлять настройками cookie в своём браузере."
+        },
+        childrenPrivacy: {
+          title: "10. Конфиденциальность детей",
+          content: "Наш сервис не предназначен для лиц младше 16 лет. Мы сознательно не собираем персональные данные детей."
+        },
+        internationalTransfers: {
+          title: "11. Международная передача данных",
+          content: "Ваши данные могут обрабатываться в странах за пределами Узбекистана. Мы обеспечиваем адекватный уровень защиты при такой передаче."
+        },
+        gdprRights: {
+          title: "12. Права в рамках GDPR",
+          content: "Если вы находитесь в ЕС, у вас есть дополнительные права согласно GDPR, включая право на подачу жалобы в надзорный орган."
+        },
+        policyChanges: {
+          title: "13. Изменения в политике",
+          content: "Мы можем обновлять данную Политику конфиденциальности. О существенных изменениях мы уведомим вас по электронной почте или через уведомления на сайте не менее чем за 30 дней до вступления изменений в силу."
+        },
+        contactInfo: {
+          title: "14. Контактная информация",
+          content: "По вопросам обработки персональных данных обращайтесь к нам:",
+          email: "Email",
+          emailValue: "sarvarsarvar944@gmail.com",
+          address: "Почтовый адрес",
+          addressValue: "Республика Узбекистан, г. Ташкент, Шайхантахурский район"
+        }
+      }
+    },
+    terms: {
+      title: "Условия предзаказа",
+      lastUpdated: "Последнее обновление: 10 августа 2025 г.",
+      footerQuestion: "Есть вопросы по условиям?",
+      footerContact: "Свяжитесь с нами:",
+      legalDocument: "Юридический документ",
+      sections: {
+        general: {
+          title: "1. Общие положения",
+          content: "Настоящие Условия предзаказа (далее — «Условия») регулируют отношения между ООО «YODDA» (далее — «Компания») и пользователем (далее — «Покупатель») при оформлении предзаказа на продукт Mentorio Solo."
+        },
+        company: {
+          title: "2. Сведения о Компании",
+          legalName: "Полное наименование",
+          legalNameValue: "Общество с ограниченной ответственностью «YODDA»",
+          founder: "Учредитель",
+          founderValue: "СУЛТОНБЕКОВ САРВАРБЕК АЛИЖОН ЎҒЛИ",
+          phone: "Телефон",
+          phoneValue: "+998 94 044 45 81",
+          email: "E-mail",
+          emailValue: "sarvarsarvar944@gmail.com",
+          address: "Адрес",
+          addressValue: "Республика Узбекистан, г. Ташкент"
+        },
+        subject: {
+          title: "3. Предмет предзаказа",
+          content: "Предзаказ предоставляет Покупателю, после запуска продукта, доступ к «Mentorio Solo» по тарифу Solo на 1 (один) месяц. Сумма предзаказа в размере 19 долларов США засчитывается как кредит в счёт оплаты первого месяца. Дальнейшее использование продукта требует активной подписки на выбранный тарифный план."
+        },
+        price: {
+          title: "4. Цена и порядок оплаты",
+          priceLabel: "Цена предзаказа",
+          priceValue: "$19 USD",
+          priceText: "Девятнадцать долларов США",
+          content: [
+            "4.1. Цена предзаказа: 19 (девятнадцать) долларов США.",
+            "4.2. Оплата производится в полном объёме при оформлении предзаказа через платёжного провайдера Polar. Компания не хранит реквизиты банковских карт.",
+            "4.3. Цена указана в USD; возможна конвертация банком Покупателя и/или взимание комиссий платёжных систем. Налоги (если применимы) могут добавляться согласно законодательству соответствующей юрисдикции."
+          ]
+        }
+      }
     }
   },
   en: {
@@ -405,6 +633,234 @@ export const translations = {
       privacy: "Privacy Policy",
       rights: "© 2024 Mentorio. All rights reserved.",
       email: "Contact: sarvarbeksultonbekov@gmail.com"
+    },
+    modal: {
+      waitlistSuccess: "Thank you! We'll be in touch!",
+      demoTitle: "Mentorio Demo",
+      demoDescription: "See how the AI mentor for startups works",
+      exampleDialogue: "Example dialogue:",
+      userMessage: "How to validate a startup idea?",
+      aiResponse: "Start with Customer Development: conduct 20-30 interviews with potential customers...",
+      metricsAnalysis: "Metrics Analysis",
+      generation: "Generation",
+      pitchDeck: "Pitch deck, BMC",
+      preorderTitle: "Mentorio Solo Pre-order"
+    },
+    preorder: {
+      title: "Mentorio Solo Pre-order",
+      subtitle: "Fill out the form to complete your pre-order",
+      email: "Email",
+      emailPlaceholder: "your@email.com",
+      name: "Full Name",
+      namePlaceholder: "Your full name",
+      startup: "Startup Name",
+      startupPlaceholder: "Your startup name",
+      phone: "Phone Number",
+      phonePlaceholder: "+1 234 567 8900",
+      telegram: "Telegram",
+      telegramPlaceholder: "@username",
+      whatsapp: "WhatsApp",
+      whatsappPlaceholder: "+1 234 567 8900",
+      termsAccept: "I accept the",
+      termsText: "pre-order terms",
+      and: "and",
+      privacyText: "privacy policy",
+      continuePayment: "Continue to Payment",
+      processing: "Processing...",
+      required: "Required field",
+      invalidEmail: "Invalid email format"
+    },
+    success: {
+      title: "Thank you for your pre-order!",
+      subtitle: "Your subscription has been successfully created",
+      whatsNext: "What's next?",
+      steps: [
+        "We've sent a confirmation to your email",
+        "You'll get access to Mentorio within 24 hours",
+        "Our team will contact you for onboarding"
+      ],
+      orderNumber: "Order number:",
+      backToHome: "Back to homepage",
+      questions: "Have questions? Contact us:",
+      loading: "Loading..."
+    },
+    chat: {
+      title: "AI Mentor",
+      subtitle: "Get personalized advice for your startup",
+      placeholder: "Describe your situation or ask a question... (Shift+Enter for new line)",
+      send: "Send",
+      sending: "Sending...",
+
+      limitWarning: "Limited version",
+      rateLimitError: "Rate limit exceeded. Try again in an hour.",
+      rateLimitReached: "You have reached your daily limit of 5 free messages. Please register to continue.",
+      errorGeneral: "An error occurred. Please try again.",
+      // exampleQuestions: [
+      //   "How to create an effective resume?",
+      //   "What skills to develop for career growth?",
+      //   "How to prepare for job interviews?"
+      // ]
+    },
+    privacy: {
+      title: "Privacy Policy",
+      lastUpdated: "Last updated: 10 December 2024",
+      footerQuestion: "Questions about data processing?",
+      footerContact: "Contact us:",
+      legalDocument: "Legal Document",
+      sections: {
+        general: {
+          title: "1. General Provisions",
+          content: "YODDA LLC (the \"Company\", \"we\") is committed to protecting the privacy of personal data of Mentorio service users (the \"Service\"). This Privacy Policy describes how we collect, use, and protect your personal information."
+        },
+        company: {
+          title: "2. Company Information",
+          dataController: "Data Controller",
+          dataControllerValue: "YODDA LLC",
+          dpo: "Data Protection Officer", 
+          dpoValue: "SULTONBEKOV SARVARBEK ALIJON O'G'LI",
+          phone: "Phone",
+          phoneValue: "+998 94 044 45 81",
+          email: "Email",
+          emailValue: "sarvarsarvar944@gmail.com",
+          address: "Address",
+          addressValue: "Republic of Uzbekistan, Tashkent city, Shaykhantakhur district"
+        },
+        dataCollection: {
+          title: "3. Information We Collect",
+          userProvided: {
+            title: "3.1 Information you provide:",
+            items: [
+              "First and last name",
+              "Email address",
+              "Startup or company information", 
+              "Language preferences"
+            ]
+          },
+          autoCollected: {
+            title: "3.2 Information collected automatically:",
+            items: [
+              "IP address",
+              "Device type and browser",
+              "Visit time and session duration",
+              "Pages you visit",
+              "Cookies and similar technologies"
+            ]
+          }
+        },
+        dataUsage: {
+          title: "4. How We Use Your Information",
+          items: [
+            "Processing pre-orders and payments",
+            "Providing access to the Mentorio service",
+            "Sending order status notifications",
+            "User technical support",
+            "Service quality improvement",
+            "Legal compliance"
+          ]
+        },
+        dataSharing: {
+          title: "5. Data Sharing with Third Parties",
+          content: "We do not sell or share your personal data with third parties, except when necessary for:",
+          items: [
+            "Payment processing (via Polar and Stripe)",
+            "Legal compliance",
+            "Protecting our rights and security"
+          ]
+        },
+        dataSecurity: {
+          title: "6. Data Security",
+          items: [
+            "Data encryption during transmission and storage",
+            "Limited access to personal data",
+            "Regular security system updates",
+            "Monitoring unauthorized access"
+          ]
+        },
+        dataRetention: {
+          title: "7. Data Retention",
+          content: "We retain your personal data only for the time necessary to achieve processing purposes or as required by law."
+        },
+        userRights: {
+          title: "8. Your Rights",
+          items: [
+            "Access to your personal data",
+            "Correction of inaccurate data",
+            "Data deletion",
+            "Processing restriction",
+            "Data portability",
+            "Objection to processing"
+          ]
+        },
+        cookies: {
+          title: "9. Use of Cookies",
+          content: "We use cookies to improve website functionality and analyze usage. You can manage cookie settings in your browser."
+        },
+        childrenPrivacy: {
+          title: "10. Children's Privacy",
+          content: "Our service is not intended for persons under 16 years of age. We do not knowingly collect personal data from children."
+        },
+        internationalTransfers: {
+          title: "11. International Data Transfers",
+          content: "Your data may be processed in countries outside Uzbekistan. We ensure adequate protection during such transfers."
+        },
+        gdprRights: {
+          title: "12. GDPR Rights",
+          content: "If you are in the EU, you have additional rights under GDPR, including the right to file a complaint with a supervisory authority."
+        },
+        policyChanges: {
+          title: "13. Policy Changes",
+          content: "We may update this Privacy Policy. We will notify you of material changes via email or website notifications at least 30 days before the changes take effect."
+        },
+        contactInfo: {
+          title: "14. Contact Information",
+          content: "For questions about personal data processing, contact us:",
+          email: "Email",
+          emailValue: "sarvarsarvar944@gmail.com",
+          address: "Postal Address",
+          addressValue: "Republic of Uzbekistan, Tashkent city, Shaykhantakhur district"
+        }
+      }
+    },
+    terms: {
+      title: "Pre-order Terms of Service",
+      lastUpdated: "Last updated: 10 August 2025",
+      footerQuestion: "Questions about these terms?",
+      footerContact: "Contact us:",
+      legalDocument: "Legal Document",
+      sections: {
+        general: {
+          title: "1. General Provisions",
+          content: "These Pre-order Terms of Service (the \"Terms\") govern the relationship between YODDA LLC (the \"Company\") and the user (the \"Buyer\") when placing a pre-order for Mentorio Solo."
+        },
+        company: {
+          title: "2. Company Information",
+          legalName: "Legal name",
+          legalNameValue: "YODDA Limited Liability Company",
+          founder: "Founder",
+          founderValue: "SULTONBEKOV SARVARBEK ALIJON O'G'LI",
+          phone: "Phone",
+          phoneValue: "+998 94 044 45 81",
+          email: "Email",
+          emailValue: "sarvarsarvar944@gmail.com",
+          address: "Address",
+          addressValue: "Republic of Uzbekistan, Tashkent city"
+        },
+        subject: {
+          title: "3. Subject Matter",
+          content: "The pre-order entitles the Buyer, upon product launch, to access 'Mentorio Solo' under the Solo plan for 1 (one) month. The pre-order amount of USD 19 is applied as credit toward the first month's payment. Continued use of the product requires an active subscription to a chosen plan."
+        },
+        price: {
+          title: "4. Price and Payment",
+          priceLabel: "Pre-order Price",
+          priceValue: "$19 USD",
+          priceText: "Nineteen US dollars",
+          content: [
+            "4.1. Pre-order price: USD 19 (nineteen US dollars).",
+            "4.2. Payment is due in full at checkout via Polar as the payment processor. The Company does not store card details.",
+            "4.3. Prices are in USD; currency conversion and/or processor fees may apply. Taxes, if applicable, may be added according to the Buyer's jurisdiction."
+          ]
+        }
+      }
     }
   }
 } as const;

@@ -15,7 +15,7 @@ export async function POST(request: Request) {
 
     // Here you would typically save to a database
     // For now, we'll just log it
-    console.log('New waitlist signup:', { email, name, startup });
+    
 
     // You can integrate with services like:
     // - Supabase, Firebase, MongoDB
@@ -27,7 +27,7 @@ export async function POST(request: Request) {
       { status: 200 }
     );
   } catch (error) {
-    console.error('Waitlist error:', error);
+    
     return NextResponse.json(
       { error: 'Something went wrong' },
       { status: 500 }

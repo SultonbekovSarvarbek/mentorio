@@ -8,7 +8,7 @@ export async function POST(request: Request) {
   try {
     // Check if Stripe key is configured
     if (!stripeKey) {
-      console.warn('Stripe secret key not configured. Please add STRIPE_SECRET_KEY to your .env.local file');
+      
       return NextResponse.json(
         { error: 'Payment system not configured. Please contact support.' },
         { status: 503 }
@@ -19,7 +19,7 @@ export async function POST(request: Request) {
       apiVersion: '2025-07-30.basil',
     });
 
-    const { planName, planPrice, isYearly, locale } = await request.json();
+    const { planName, planPrice, locale } = await request.json();
 
     // Create Stripe checkout session
     const session = await stripe.checkout.sessions.create({
@@ -37,7 +37,7 @@ export async function POST(request: Request) {
             },
             unit_amount: Math.round(parseFloat(planPrice.replace('$', '')) * 100), // Convert to cents
             recurring: {
-              interval: isYearly ? 'year' : 'month',
+              interval: 'month',
             },
           },
           quantity: 1,
@@ -48,7 +48,6 @@ export async function POST(request: Request) {
       cancel_url: `${process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000'}/`,
       metadata: {
         planName,
-        isYearly: String(isYearly),
       },
       // Pre-fill customer email if available
       customer_email: undefined, // You can pass email from the form if needed
@@ -60,7 +59,7 @@ export async function POST(request: Request) {
 
     return NextResponse.json({ sessionId: session.id, url: session.url });
   } catch (error) {
-    console.error('Stripe error:', error);
+    
     return NextResponse.json(
       { error: 'Failed to create checkout session' },
       { status: 500 }
