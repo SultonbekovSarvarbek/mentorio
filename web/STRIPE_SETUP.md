@@ -18,7 +18,7 @@ STRIPE_SECRET_KEY=sk_test_YOUR_SECRET_KEY_HERE
 NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=pk_test_YOUR_PUBLISHABLE_KEY_HERE
 
 # Your domain
-NEXT_PUBLIC_APP_URL=http://localhost:3000
+NEXT_PUBLIC_APP_URL=https://prepo.uz
 ```
 
 ## 3. Test the integration
@@ -67,6 +67,6 @@ To handle subscription events (renewals, cancellations):
 1. Install Stripe CLI: https://stripe.com/docs/stripe-cli
 2. Run webhook forwarding:
    ```bash
-   stripe listen --forward-to localhost:3000/api/stripe/webhook
+   stripe listen --forward-to https://prepo.uz/api/stripe/webhook
    ```
 3. Create webhook endpoint at `/api/stripe/webhook` to handle events 

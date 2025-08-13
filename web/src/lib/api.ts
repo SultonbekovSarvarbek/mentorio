@@ -1,5 +1,5 @@
 // API configuration for NestJS backend
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001';
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://api.prepo.uz';
 
 export const apiConfig = {
   baseUrl: API_BASE_URL,

@@ -163,6 +163,10 @@ export function AIChat({ lang }: AIChatProps) {
               {t.chat.title}
             </CardTitle>
             <CardDescription>{t.chat.subtitle}</CardDescription>
+            {/* Temporary debug info - remove after testing */}
+            <div className="text-xs text-gray-400 mt-1">
+              API URL: {process.env.NEXT_PUBLIC_API_URL || 'http://api.prepo.uz'}
+            </div>
           </div>
           <div className="flex items-center gap-2">
             {remainingRequests !== null && (
